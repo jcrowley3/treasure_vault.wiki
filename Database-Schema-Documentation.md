@@ -1,6 +1,6 @@
 ### Character Table
 
-- **Table Name**: `characters`
+- **Table Name**: `character`
 - **Columns**:
   - `id` (UUID, Primary Key): Unique identifier for the character.
   - `name` (String): Name of the character.
@@ -24,7 +24,7 @@
 
 ### Magic Item Table
 
-- **Table Name**: `magic_items`
+- **Table Name**: `magic_item`
 - **Columns**:
   - `id` (UUID, Primary Key): Unique identifier for the item.
   - `name` (String): Name of the item.
