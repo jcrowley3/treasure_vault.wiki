@@ -1,5 +1,3 @@
-### Table Schema Documentation
-
 #### Character Table
 
 - **Table Name**: `characters`
