@@ -1,4 +1,4 @@
-#### Character Endpoint
+### Character Endpoint
 
 - **GET /characters**
   - **Description**: Retrieve all characters.
