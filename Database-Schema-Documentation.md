@@ -1,4 +1,4 @@
-#### Character Table
+### Character Table
 
 - **Table Name**: `characters`
 - **Columns**:
@@ -9,7 +9,7 @@
   - `created_at` (Timestamp): Timestamp when the character was created.
   - `updated_at` (Timestamp): Timestamp when the character was last updated.
 
-#### Item Table
+### Item Table
 
 - **Table Name**: `items`
 - **Columns**:
@@ -22,7 +22,7 @@
   - `created_at` (Timestamp): Timestamp when the item was created.
   - `updated_at` (Timestamp): Timestamp when the item was last updated.
 
-#### Character Items Table
+### Character Items Table
 
 - **Table Name**: `character_items`
 - **Columns**:
