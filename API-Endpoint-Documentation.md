@@ -1,40 +1,40 @@
 ### Character Endpoint
 
-- **GET /characters**
+- **GET /character**
   - **Description**: Retrieve all characters.
   - **Response**: JSON array of character objects.
 
-- **GET /characters/{id}**
+- **GET /character/{id}**
   - **Description**: Retrieve a specific character by ID.
   - **Parameters**:
     - `id` (path) - The ID of the character.
   - **Response**: JSON object of the character.
 
-- **GET /characters/item-class/{class}**
+- **GET /character/item-class/{class}**
   - **Description**: Retrieve characters by item class.
   - **Parameters**:
     - `class` (path) - The item class.
   - **Response**: JSON array of character objects.
 
-- **POST /characters**
+- **POST /character**
   - **Description**: Create a new character.
   - **Request Body**: JSON object with character details.
   - **Response**: JSON object of the created character.
 
-- **PUT /characters/{id}**
+- **PUT /character/{id}**
   - **Description**: Update a character by ID.
   - **Parameters**:
     - `id` (path) - The ID of the character.
   - **Request Body**: JSON object with updated character details.
   - **Response**: JSON object of the updated character.
 
-- **DELETE /characters/{id}**
+- **DELETE /character/{id}**
   - **Description**: Delete a character by ID.
   - **Parameters**:
     - `id` (path) - The ID of the character.
   - **Response**: Success message.
 
-- **PATCH /characters/{id}/items**
+- **PATCH /character/{id}/items**
   - **Description**: Update item status or delete items from the character.
   - **Parameters**:
     - `id` (path) - The ID of the character.
@@ -43,27 +43,27 @@
 
 ### Magic Item Endpoint
 
-- **GET /items/random**
+- **GET /magic_item/random**
   - **Description**: Retrieve a random item or multiple items by rank or random exclusion.
   - **Response**: JSON array of item objects.
 
-- **GET /items**
+- **GET /magic_item**
   - **Description**: Retrieve items by name (partial match allowed).
   - **Parameters**:
     - `name` (query) - The name of the item.
   - **Response**: JSON array of item objects.
 
-- **POST /items**
+- **POST /magic_item**
   - **Description**: Create a new item (via CSV upload or structured POST request).
   - **Request Body**: JSON object with item details or CSV file.
   - **Response**: JSON object of the created item.
 
-- **PUT /items**
+- **PUT /magic_item**
   - **Description**: Update items (via CSV or individually).
   - **Request Body**: JSON object with updated item details or CSV file.
   - **Response**: JSON object of the updated item.
 
-- **DELETE /items/{id}**
+- **DELETE /magic_item/{id}**
   - **Description**: Delete an item by ID.
   - **Parameters**:
     - `id` (path) - The ID of the item.
@@ -77,7 +77,7 @@
     - `character_id` (path) - The ID of the character.
   - **Response**: JSON array of character-item objects.
 
-- **GET /inventory/item/{item_id}**
+- **GET /inventory/magic_item/{item_id}**
   - **Description**: Retrieve characters by item.
   - **Parameters**:
     - `item_id` (path) - The ID of the item.
