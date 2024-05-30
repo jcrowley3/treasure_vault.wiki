@@ -41,7 +41,7 @@
   - **Request Body**: JSON object with item updates.
   - **Response**: Success message.
 
-#### Item/Loot Endpoint
+### Item/Loot Endpoint
 
 - **GET /items/random**
   - **Description**: Retrieve a random item or multiple items by rank or random exclusion.
@@ -69,7 +69,7 @@
     - `id` (path) - The ID of the item.
   - **Response**: Success message.
 
-#### Character-Items Endpoint
+### Character-Items Endpoint
 
 - **GET /character-items/{character_id}**
   - **Description**: Retrieve items by character, status, and date.
