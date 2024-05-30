@@ -41,7 +41,7 @@
   - **Request Body**: JSON object with item updates.
   - **Response**: Success message.
 
-### Item/Loot Endpoint
+### Magic Item Endpoint
 
 - **GET /items/random**
   - **Description**: Retrieve a random item or multiple items by rank or random exclusion.
@@ -69,31 +69,37 @@
     - `id` (path) - The ID of the item.
   - **Response**: Success message.
 
-### Character-Items Endpoint
+### Character Inventory Endpoint
 
-- **GET /character-items/{character_id}**
+- **GET /inventory/{character_id}**
   - **Description**: Retrieve items by character, status, and date.
   - **Parameters**:
     - `character_id` (path) - The ID of the character.
   - **Response**: JSON array of character-item objects.
 
-- **GET /character-items**
+- **GET /inventory/item/{item_id}**
+  - **Description**: Retrieve characters by item.
+  - **Parameters**:
+    - `item_id` (path) - The ID of the item.
+  - **Response**: JSON array of character IDs.
+
+- **GET /inventory**
   - **Description**: Retrieve all character items.
   - **Response**: JSON array of character-item objects.
 
-- **POST /character-items**
+- **POST /inventory**
   - **Description**: Create a new character-item entry.
   - **Request Body**: JSON object with character-item details.
   - **Response**: JSON object of the created character-item entry.
 
-- **PUT /character-items/{id}**
+- **PUT /inventory/{id}**
   - **Description**: Update a character-item entry by ID.
   - **Parameters**:
     - `id` (path) - The ID of the character-item entry.
   - **Request Body**: JSON object with updated character-item details.
   - **Response**: JSON object of the updated character-item entry.
 
-- **DELETE /character-items/{id}**
+- **DELETE /inventory/{id}**
   - **Description**: Delete a character-item entry by ID.
   - **Parameters**:
     - `id` (path) - The ID of the character-item entry.
