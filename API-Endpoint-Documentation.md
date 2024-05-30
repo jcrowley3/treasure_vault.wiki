@@ -1,5 +1,3 @@
-### Endpoint Documentation
-
 #### Character Endpoint
 
 - **GET /characters**
